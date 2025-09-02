@@ -1,0 +1,15 @@
+{
+  "name": "ebd",
+  "version": "1.0.0",
+  "description": "Sistema completo para gerenciamento da Escola Bíblica Dominical com aplicativo mobile para professores e plataforma web para secretarias.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
